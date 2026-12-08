@@ -19,7 +19,6 @@ The Notes App contains the following files:
 - understore.js: Handles the store logic and manages application data.
 
 3. Describe what is written in each file.
-File	What is written inside it?
 app.jsx	Contains the main App component and connects different components.
 auth.jsx	Contains authentication-related code.
 index.css	Contains CSS properties for designing the application.
