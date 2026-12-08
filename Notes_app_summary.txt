@@ -1,0 +1,41 @@
+
+1. Which files are there in the Notes App?
+The Notes App contains the following files:
+1. app.jsx
+2. auth.jsx
+3. index.css
+4. main.jsx
+5. notes.jsx
+6. understore.jsx
+7. understore.js
+
+2. What is the need of these files?
+- app.jsx: Main application component that manages the overall app.
+- auth.jsx: Handles user authentication, such as login and signup.
+- index.css: Provides styling, colours, fonts and layout to the application.
+- main.jsx: Entry point of the React application. It renders the App component.
+- notes.jsx: Handles the notes functionality, such as creating, viewing and deleting notes.
+- understore.jsx: Provides the user interface or component related to the underlying store.
+- understore.js: Handles the store logic and manages application data.
+
+3. Describe what is written in each file.
+File	What is written inside it?
+app.jsx	Contains the main App component and connects different components.
+auth.jsx	Contains authentication-related code.
+index.css	Contains CSS properties for designing the application.
+main.jsx	Imports React, App and CSS, and renders the application.
+notes.jsx	Contains functions and components for managing notes.
+understore.jsx	Contains the store-related React component.
+understore.js	Contains store logic and data management functions.
+
+
+4. Describe the flow of the system.
+The flow of the Notes App is:
+1. main.jsx starts the React application.
+2. It loads app.jsx, which acts as the main component.
+3. The user goes through auth.jsx for authentication.
+4. After successful authentication, the user accesses the Notes App.
+5. notes.jsx allows the user to create, view and delete notes.
+6. understore.js manages the application's data.
+7. understore.jsx connects the store functionality with the user interface.
+8. index.css provides styling to the application.
