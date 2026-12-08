@@ -8,6 +8,7 @@ The Notes App contains the following files:
 5. notes.jsx
 6. understore.jsx
 7. understore.js
+8.Logout.jsx
 
 2. What is the need of these files?
 - app.jsx: Main application component that manages the overall app.
@@ -17,6 +18,7 @@ The Notes App contains the following files:
 - notes.jsx: Handles the notes functionality, such as creating, viewing and deleting notes.
 - understore.jsx: Provides the user interface or component related to the underlying store.
 - understore.js: Handles the store logic and manages application data.
+- Logout.jsx:  It contains the logout-related component or function that handles the logout action and redirects the user to the login page.
 
 3. Describe what is written in each file.
 app.jsx	Contains the main App component and connects different components.
@@ -35,6 +37,7 @@ The flow of the Notes App is:
 3. The user goes through auth.jsx for authentication.
 4. After successful authentication, the user accesses the Notes App.
 5. notes.jsx allows the user to create, view and delete notes.
-6. understore.js manages the application's data.
+6. understore.js manages the application's data. 
 7. understore.jsx connects the store functionality with the user interface.
 8. index.css provides styling to the application.
+9. Logout.jsx allows user to logout from current session and return to login page.
